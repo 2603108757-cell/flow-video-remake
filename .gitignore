@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+_tmp/
+outputs/
+upload_to_flow/
+*.mp4
+*.jpg
+*.png
+.DS_Store
+Thumbs.db
